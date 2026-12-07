@@ -3,6 +3,19 @@
 ## [Unreleased]
 
 
+## [v364] - 2026-12-01
+
+- Updated Pipenv from 2026.11.0 to 2026.12.2 (except for apps using Python 3.10, which remain on 2026.10.4). ([#2193](https://github.com/heroku/heroku-buildpack-python/pull/2193))
+- Updated Poetry from 2.5.1 to 2.5.2. ([#2193](https://github.com/heroku/heroku-buildpack-python/pull/2193))
+- Updated uv from 0.13.9 to 0.13.11. ([#2193](https://github.com/heroku/heroku-buildpack-python/pull/2193))
+
+## [v363] - 2026-11-19
+
+- Changed the editable install path rewrite to only search the top level of `site-packages/`. ([#2186](https://github.com/heroku/heroku-buildpack-python/pull/2186))
+- Updated pip from 26.2.2 to 26.3. ([#2190](https://github.com/heroku/heroku-buildpack-python/pull/2190))
+- Updated Pipenv from 2026.10.4 to 2026.11.0 (except for apps using Python 3.10, which remain on 2026.10.4). ([#2190](https://github.com/heroku/heroku-buildpack-python/pull/2190))
+- Updated uv from 0.13.6 to 0.13.9. ([#2190](https://github.com/heroku/heroku-buildpack-python/pull/2190))
+
 ## [v362] - 2026-11-09
 
 - Changed the default Python version for new apps from 3.14 to 3.15. ([#2182](https://github.com/heroku/heroku-buildpack-python/pull/2182))
@@ -1631,7 +1644,9 @@ Default Python is now latest 2.7.10. Updated pip and Distribute.
 - Setuptools updated to v16.0
 - pip updated to v7.0.1
 
-[unreleased]: https://github.com/heroku/heroku-buildpack-python/compare/v362...main
+[unreleased]: https://github.com/heroku/heroku-buildpack-python/compare/v364...main
+[v364]: https://github.com/heroku/heroku-buildpack-python/compare/v363...v364
+[v363]: https://github.com/heroku/heroku-buildpack-python/compare/v362...v363
 [v362]: https://github.com/heroku/heroku-buildpack-python/compare/v361...v362
 [v361]: https://github.com/heroku/heroku-buildpack-python/compare/v360...v361
 [v360]: https://github.com/heroku/heroku-buildpack-python/compare/v359...v360
